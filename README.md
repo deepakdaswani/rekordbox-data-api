@@ -112,7 +112,7 @@ http://127.0.0.1:8000/docs
 Example BPM progression from a set:
 
 ```bash
-python -m src/plot_bpm.py --utput docs/bpm_plot.png  {id}
+python -m src/plot_bpm.py --save docs/bpm_plot.png  {id}
 ```
 
 ![BPM Plot](docs/bpm_plot.png)
